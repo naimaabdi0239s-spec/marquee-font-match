@@ -6,7 +6,7 @@ import woodgrow from "@/assets/africa-woodgrow.png.asset.json";
 const testimonials = [
   {
     quote:
-      "We have spoken to so many different companies, and all of them are probably much larger than Acre Insights. However, what we found in Acre Insights, we haven’t found anywhere else: the knowledge, the team, the commitment to our projects. That has led us to make an internal decision to have them as our primary dMRV partner for all of our agroforestry projects in Africa, as well as outside of Africa.",
+      "What we found in Acre Insights, we haven’t found anywhere else: the knowledge, the team, the commitment to our projects.",
     name: "Amro Zakaria",
     role: "Kyoto Network",
     logo: kyoto.url,
