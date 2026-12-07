@@ -33,7 +33,7 @@ export function TestimonialMarquee() {
   return (
     <section
       aria-label="Customer testimonials"
-      className="marquee-font overflow-hidden bg-background py-14 text-foreground sm:py-16"
+      className="marquee-font overflow-hidden bg-background py-14 sm:py-16"
     >
       <div className="group flex">
         <div className="marquee-track flex w-max shrink-0 items-start group-hover:[animation-play-state:paused]">
@@ -43,14 +43,14 @@ export function TestimonialMarquee() {
               aria-hidden={i >= testimonials.length}
               className="flex w-[84vw] max-w-[440px] shrink-0 flex-col pr-9 sm:w-[440px] sm:pr-14 lg:w-[500px] lg:pr-16"
             >
-              <blockquote className="text-[18px] font-normal leading-[1.55] tracking-[-0.025em] sm:text-[21px] sm:leading-[1.5]">
+              <blockquote className="text-[18px] font-normal leading-[1.55] tracking-[-0.025em] text-[#6C756E] sm:text-[21px] sm:leading-[1.5]">
                 “{t.quote.replace(/^“|”$/g, "")}”
               </blockquote>
               <figcaption className="mt-7 flex min-h-[76px] flex-col items-start">
-                <div className="marquee-name text-[14px] font-semibold leading-[1.35] tracking-[-0.01em] sm:text-[15px]">
+                <div className="marquee-name text-[14px] font-semibold leading-[1.35] tracking-[-0.01em] text-[#52745B] sm:text-[15px]">
                   {t.name}
                 </div>
-                <div className="mt-1 text-[12px] leading-[1.45] text-muted-foreground sm:text-[13px]">
+                <div className="mt-1 text-[12px] leading-[1.45] text-[#6C756E] sm:text-[13px]">
                   {t.role}
                 </div>
                 <img
