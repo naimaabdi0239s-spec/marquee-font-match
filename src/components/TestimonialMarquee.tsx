@@ -47,7 +47,7 @@ export function TestimonialMarquee() {
                 “{t.quote.replace(/^“|”$/g, "")}”
               </blockquote>
               <figcaption className="mt-7 flex min-h-[76px] flex-col items-start">
-                <div className="text-[14px] font-semibold leading-[1.35] tracking-[-0.01em] sm:text-[15px]">
+                <div className="marquee-name text-[14px] font-semibold leading-[1.35] tracking-[-0.01em] sm:text-[15px]">
                   {t.name}
                 </div>
                 <div className="mt-1 text-[12px] leading-[1.45] text-muted-foreground sm:text-[13px]">
