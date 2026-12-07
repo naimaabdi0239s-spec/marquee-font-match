@@ -70,25 +70,25 @@
   --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
   --color-sidebar-border: var(--sidebar-border);
   --color-sidebar-ring: var(--sidebar-ring);
-  --font-marquee: "Inter", "Helvetica Neue", Arial, sans-serif;
+  --font-marquee: "Montserrat", "Helvetica Neue", Arial, sans-serif;
 }
 
 :root {
   --radius: 0.625rem;
   --background: oklch(0.956 0.010 140.5);
-  --foreground: oklch(0.179 0.034 169.8);
+  --foreground: oklch(0.38 0.07 155);
   --card: oklch(1 0 89.9);
-  --card-foreground: oklch(0.179 0.034 169.8);
+  --card-foreground: oklch(0.38 0.07 155);
   --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.179 0.034 169.8);
+  --popover-foreground: oklch(0.38 0.07 155);
   --primary: oklch(0.768 0.109 128.2);
-  --primary-foreground: oklch(0.179 0.034 169.8);
+  --primary-foreground: oklch(0.38 0.07 155);
   --secondary: oklch(0.971 0.004 134.8);
-  --secondary-foreground: oklch(0.179 0.034 169.8);
+  --secondary-foreground: oklch(0.38 0.07 155);
   --muted: oklch(0.971 0.004 134.8);
-  --muted-foreground: oklch(0.553 0.015 152.4);
+  --muted-foreground: oklch(0.50 0.025 155);
   --accent: oklch(0.768 0.109 128.2);
-  --accent-foreground: oklch(0.179 0.034 169.8);
+  --accent-foreground: oklch(0.38 0.07 155);
   --destructive: oklch(0.577 0.245 27.325);
   --destructive-foreground: oklch(0.984 0.003 247.858);
   --border: oklch(0.925 0.008 140);
