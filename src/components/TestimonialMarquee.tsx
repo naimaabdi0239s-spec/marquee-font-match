@@ -1,6 +1,6 @@
 import kyoto from "@/assets/kyoto-network.png.asset.json";
 import nasaru from "@/assets/nasaru-naturals.png.asset.json";
-import victoryFarms from "@/assets/victory-farms.png.asset.json";
+import victoryFarms from "@/assets/victory-farms-gray.png.asset.json";
 
 const testimonials = [
   {
