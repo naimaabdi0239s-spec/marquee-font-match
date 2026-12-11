@@ -1,7 +1,6 @@
 import kyoto from "@/assets/kyoto-network.png.asset.json";
 import nasaru from "@/assets/nasaru-naturals.png.asset.json";
 import victoryFarms from "@/assets/victory-farms-monochrome.svg";
-import woodgrow from "@/assets/africa-woodgrow.png.asset.json";
 
 const testimonials = [
   {
@@ -13,7 +12,7 @@ const testimonials = [
   },
   {
     quote:
-      "The maps were excellent. But the bigger payoff came from something we hadn't planned.",
+      "Shout out to the Acre Insights team for great work. If you need aerial mapping and insights from the sky for your farm in Kenya, I'd recommend them!",
     name: "Janno van der Laan",
     role: "Farm Owner · Shompole, Kenya",
     logo: nasaru.url,
