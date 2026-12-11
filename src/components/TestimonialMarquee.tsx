@@ -1,6 +1,6 @@
 import kyoto from "@/assets/kyoto-network.png.asset.json";
 import nasaru from "@/assets/nasaru-naturals.png.asset.json";
-import victoryFarms from "@/assets/victory-farms-monochrome.svg";
+import victoryFarms from "@/assets/victory-farms.png.asset.json";
 
 const testimonials = [
   {
@@ -22,7 +22,7 @@ const testimonials = [
       "A special thanks to Acre Insights for their expertise and pioneering capability!",
     name: "Joseph Rehmann",
     role: "Founder & CEO · Victory Group",
-    logo: victoryFarms,
+    logo: victoryFarms.url,
   },
 ];
 
